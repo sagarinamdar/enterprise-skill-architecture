@@ -208,4 +208,3 @@ Across 5 repeated test iterations comparing standard prompting against the 3-Fil
 
 ## 12. License
 MIT License. Free to use, adapt, and build upon for enterprise and academic research.
-`skills/pattern-catalog.md#pattern-1-scoped-connection-guard` 
